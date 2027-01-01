@@ -2,7 +2,7 @@ export default function Home(){
   return(
     <main style={{fontFamily:'sans-serif',padding:20,textAlign:'center',background:'#FFF7ED',minHeight:'100vh'}}>
       <p style={{letterSpacing:3}}>UNDANGAN PERNIKAHAN</p>
-      <img src="/adis.jpg" style={{width:'100%',borderRadius:20}} />
+      <img src="/IMG-20261004-WA8803.jpgstyle={{width:'100%',borderRadius:20}} />
       <h1 style={{fontSize:36,margin:'16px 0 4px'}}>Adis & Pasangan</h1>
       <p>Kami mengundang Anda untuk merayakan hari bahagia kami</p>
       <div style={{background:'white',padding:16,borderRadius:16,marginTop:16}}>
